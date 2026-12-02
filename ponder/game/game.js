@@ -27,6 +27,8 @@ player.image.onload = function() {
 // game loop
 requestAnimationFrame(update);
 
+// setinterval also works
+
 function update() {
     requestAnimationFrame(update);
     // clear the screen each time

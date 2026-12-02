@@ -1,3 +1,37 @@
-html {
-    background-color: aqua;
+@import url('https://fonts.googleapis.com/css2?family=Carter+One&family=Commissioner:wght@100..900&display=swap');
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    background-color: black;
+}
+
+#gameContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+canvas {
+    border: solid 4px white;
+    box-shadow: gray 5px 5px 10px;
+    border-radius: 4px;
+    background-color: #0D1821;
+}
+
+h1 {
+    font-family: "Carter One", sans-serif;
+    color: white;
+    margin: 0;
+    padding: 15px;
+}
+
+header {
+    background-color: #0D1821;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
 }
